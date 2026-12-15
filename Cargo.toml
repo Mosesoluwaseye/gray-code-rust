@@ -1,0 +1,7 @@
+[package]
+name = "gray-code-rust"
+version = "0.1.0"
+edition = "2024"
+description = "Rust solution for CSES Gray Code (Problem 2205)."
+
+[dependencies]
